@@ -4,5 +4,5 @@
 This project provides basic student management functionality.
 
 ## Features
-- Student registration
-- Student information management
+- Student online registration
+- Student profile management
